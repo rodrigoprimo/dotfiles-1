@@ -1073,7 +1073,7 @@
             /* requires perl on PATH if omit interpreter_path */
         },
         "phpcbf": {
-            "info": "https://github.com/squizlabs/PHP_CodeSniffer",
+            "info": "https://github.com/PHPCSStandards/PHP_CodeSniffer",
             "enable": false,
             "format_on_save": false,
             "format_on_paste": false,

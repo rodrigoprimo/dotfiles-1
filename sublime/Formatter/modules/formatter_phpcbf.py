@@ -4,7 +4,7 @@ INTERPRETERS = ['php']
 EXECUTABLES = ['phpcbf.phar']
 DOTFILES = ['.phpcs.xml', 'phpcs.xml', '.phpcs.xml.dist', 'phpcs.xml.dist']
 MODULE_CONFIG = {
-    'source': 'https://github.com/squizlabs/PHP_CodeSniffer',
+    'source': 'https://github.com/PHPCSStandards/PHP_CodeSniffer',
     'name': 'PHP CodeSniffer',
     'uid': 'phpcbf',
     'type': 'beautifier',
